@@ -1,0 +1,869 @@
+fileFormatVersion: 2
+guid: a30b8aa3767e82648bf1b65f1af63b4a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 758497007571101141
+    second: RootWave_smooth_0
+  - first:
+      213: 248242528775377341
+    second: RootWave_smooth_1
+  - first:
+      213: 2814552622442471630
+    second: RootWave_smooth_2
+  - first:
+      213: -2431952706390986115
+    second: RootWave_smooth_3
+  - first:
+      213: -4047406995502084403
+    second: RootWave_smooth_4
+  - first:
+      213: 9059456181285245627
+    second: RootWave_smooth_5
+  - first:
+      213: -8438397904325744572
+    second: RootWave_smooth_6
+  - first:
+      213: -8356155756770119353
+    second: RootWave_smooth_7
+  - first:
+      213: -5112514704391595943
+    second: RootWave_smooth_8
+  - first:
+      213: 8826432784181072894
+    second: RootWave_smooth_9
+  - first:
+      213: 3713834040997241234
+    second: RootWave_smooth_10
+  - first:
+      213: 1446854692137955107
+    second: RootWave_smooth_11
+  - first:
+      213: 7861801334831147141
+    second: RootWave_smooth_12
+  - first:
+      213: 2822539683925165927
+    second: RootWave_smooth_13
+  - first:
+      213: 6002755371360646034
+    second: RootWave_smooth_14
+  - first:
+      213: -4875465194713515913
+    second: RootWave_smooth_15
+  - first:
+      213: 2811380138908962860
+    second: RootWave_smooth_16
+  - first:
+      213: -1196782928507279996
+    second: RootWave_smooth_17
+  - first:
+      213: -189619924387989155
+    second: RootWave_smooth_18
+  - first:
+      213: 5133866979271919050
+    second: RootWave_smooth_19
+  - first:
+      213: -2042648974851059734
+    second: RootWave_smooth_20
+  - first:
+      213: 4291920792265228665
+    second: RootWave_smooth_21
+  - first:
+      213: 5083383603576475356
+    second: RootWave_smooth_22
+  - first:
+      213: -4667407890579175555
+    second: RootWave_smooth_23
+  - first:
+      213: 4015838347299053130
+    second: RootWave_smooth_24
+  - first:
+      213: -2959018001756129782
+    second: RootWave_smooth_25
+  - first:
+      213: 4407576504272135819
+    second: RootWave_smooth_26
+  - first:
+      213: 6252809074068117855
+    second: RootWave_smooth_27
+  - first:
+      213: 9141943808204873526
+    second: RootWave_smooth_28
+  - first:
+      213: 8863073294174062033
+    second: RootWave_smooth_29
+  - first:
+      213: 5068745432167117907
+    second: RootWave_smooth_30
+  - first:
+      213: 2797067183414791722
+    second: RootWave_smooth_31
+  - first:
+      213: 1397684062658604086
+    second: RootWave_smooth_32
+  - first:
+      213: 3007700217775627255
+    second: RootWave_smooth_33
+  - first:
+      213: -4218696913580429182
+    second: RootWave_smooth_34
+  - first:
+      213: 2644175513061107271
+    second: RootWave_smooth_35
+  - first:
+      213: -8540947253882210661
+    second: RootWave_smooth_36
+  - first:
+      213: -7256506449182054269
+    second: RootWave_smooth_37
+  - first:
+      213: -611464888922896298
+    second: RootWave_smooth_38
+  - first:
+      213: 2057546918975962928
+    second: RootWave_smooth_39
+  - first:
+      213: 2989462948765698683
+    second: RootWave_smooth_40
+  - first:
+      213: -4475826577603190955
+    second: RootWave_smooth_41
+  - first:
+      213: -3596684206738861041
+    second: RootWave_smooth_42
+  - first:
+      213: 3327522796526343403
+    second: RootWave_smooth_43
+  - first:
+      213: 8271896584329564241
+    second: RootWave_smooth_44
+  - first:
+      213: -1951715324801024961
+    second: RootWave_smooth_45
+  - first:
+      213: -787966721138597147
+    second: RootWave_smooth_46
+  - first:
+      213: 382193750481134783
+    second: RootWave_smooth_47
+  - first:
+      213: -3625821439729366770
+    second: RootWave_smooth_48
+  - first:
+      213: 1171943838320290565
+    second: RootWave_smooth_49
+  - first:
+      213: 1062511098537308468
+    second: RootWave_smooth_50
+  - first:
+      213: -7944127720642406017
+    second: RootWave_smooth_51
+  - first:
+      213: -6990528525458988240
+    second: RootWave_smooth_52
+  - first:
+      213: -4837562147124334850
+    second: RootWave_smooth_53
+  - first:
+      213: 828965833873550181
+    second: RootWave_smooth_54
+  - first:
+      213: 5245146419057255326
+    second: RootWave_smooth_55
+  - first:
+      213: -7117451485063346015
+    second: RootWave_smooth_56
+  - first:
+      213: -7355229199050384238
+    second: RootWave_smooth_57
+  - first:
+      213: 8665350679486666771
+    second: RootWave_smooth_58
+  - first:
+      213: 4537754697368956216
+    second: RootWave_smooth_59
+  - first:
+      213: -4424836843143713651
+    second: RootWave_smooth_60
+  - first:
+      213: 8280785496903598830
+    second: RootWave_smooth_61
+  - first:
+      213: -3078700293085668313
+    second: RootWave_smooth_62
+  - first:
+      213: 5653498894345615226
+    second: RootWave_smooth_63
+  - first:
+      213: 3866791302282834279
+    second: RootWave_smooth_64
+  - first:
+      213: 4888898785540515785
+    second: RootWave_smooth_65
+  - first:
+      213: 4340965228516353932
+    second: RootWave_smooth_66
+  - first:
+      213: -1659208675815567124
+    second: RootWave_smooth_67
+  - first:
+      213: -6157211519608271840
+    second: RootWave_smooth_68
+  - first:
+      213: -2686358315586863640
+    second: RootWave_smooth_69
+  - first:
+      213: -307796111071260586
+    second: RootWave_smooth_70
+  - first:
+      213: -4721140192733540126
+    second: RootWave_smooth_71
+  - first:
+      213: -2955385307876992741
+    second: RootWave_smooth_72
+  - first:
+      213: -8707082447492832440
+    second: RootWave_smooth_73
+  - first:
+      213: 8368590792616478380
+    second: RootWave_smooth_74
+  - first:
+      213: -4772173535302363803
+    second: RootWave_smooth_75
+  - first:
+      213: -8085940266914535907
+    second: RootWave_smooth_76
+  - first:
+      213: 7537090152518390343
+    second: RootWave_smooth_77
+  - first:
+      213: 1037669078416766810
+    second: RootWave_smooth_78
+  - first:
+      213: -3729659311586172423
+    second: RootWave_smooth_79
+  - first:
+      213: -6009414678446230809
+    second: RootWave_smooth_80
+  - first:
+      213: -4036603908824057613
+    second: RootWave_smooth_81
+  - first:
+      213: 6852115863481946207
+    second: RootWave_smooth_82
+  - first:
+      213: -7311914334912866836
+    second: RootWave_smooth_83
+  - first:
+      213: 3630348204493475611
+    second: RootWave_smooth_84
+  - first:
+      213: 8510599360133604948
+    second: RootWave_smooth_85
+  - first:
+      213: 7153997066358814703
+    second: RootWave_smooth_86
+  - first:
+      213: -3135359114622540629
+    second: RootWave_smooth_87
+  - first:
+      213: 8723710002475558854
+    second: RootWave_smooth_88
+  - first:
+      213: -1436717002686979419
+    second: RootWave_smooth_89
+  - first:
+      213: 2280501233242974887
+    second: RootWave_smooth_90
+  - first:
+      213: -8431196988746782637
+    second: RootWave_smooth_91
+  - first:
+      213: -3123831087854378077
+    second: RootWave_smooth_92
+  - first:
+      213: 3647374296872310207
+    second: RootWave_smooth_93
+  - first:
+      213: -2994521571645350975
+    second: RootWave_smooth_94
+  - first:
+      213: -5553347698753490884
+    second: RootWave_smooth_95
+  - first:
+      213: -6375803985382477312
+    second: RootWave_smooth_96
+  - first:
+      213: -8173056687610989850
+    second: RootWave_smooth_97
+  - first:
+      213: -311619055355942297
+    second: RootWave_smooth_98
+  - first:
+      213: -5192402355740311799
+    second: RootWave_smooth_99
+  - first:
+      213: 539126794896460111
+    second: RootWave_smooth_100
+  - first:
+      213: 7683294782919021149
+    second: RootWave_smooth_101
+  - first:
+      213: -4788565829624596947
+    second: RootWave_smooth_102
+  - first:
+      213: 4712724662573596153
+    second: RootWave_smooth_103
+  - first:
+      213: 2077908213254528413
+    second: RootWave_smooth_104
+  - first:
+      213: -896706553195989877
+    second: RootWave_smooth_105
+  - first:
+      213: -6691000853625234160
+    second: RootWave_smooth_106
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RootWave_smooth_0
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 71
+        height: 35
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5e87b7209b68a00800000000000000
+      internalID: 758497007571101141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_1
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 0
+        width: 148
+        height: 54
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db11dc1c34fe17300800000000000000
+      internalID: 248242528775377341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_2
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 0
+        width: 187
+        height: 89
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec0e35ea2bc4f0720800000000000000
+      internalID: 2814552622442471630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_3
+      rect:
+        serializedVersion: 2
+        x: 1570
+        y: 0
+        width: 196
+        height: 101
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d72f30906e7ff3ed0800000000000000
+      internalID: -2431952706390986115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_4
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 0
+        width: 357
+        height: 206
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcecaab18c8b4d7c0800000000000000
+      internalID: -4047406995502084403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_5
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 0
+        width: 444
+        height: 190
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb259b7d567a9bd70800000000000000
+      internalID: 9059456181285245627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_6
+      rect:
+        serializedVersion: 2
+        x: 2664
+        y: 0
+        width: 444
+        height: 179
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448634780d9c4ea80800000000000000
+      internalID: -8438397904325744572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_7
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 0
+        width: 444
+        height: 163
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 741b1edac98f80c80800000000000000
+      internalID: -8356155756770119353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_8
+      rect:
+        serializedVersion: 2
+        x: 3552
+        y: 0
+        width: 444
+        height: 128
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95817cfa6f2bc09b0800000000000000
+      internalID: -5112514704391595943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_9
+      rect:
+        serializedVersion: 2
+        x: 3996
+        y: 0
+        width: 444
+        height: 120
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef399fe4ad9cd7a70800000000000000
+      internalID: 8826432784181072894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_10
+      rect:
+        serializedVersion: 2
+        x: 4440
+        y: 0
+        width: 444
+        height: 113
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291e46032603a8330800000000000000
+      internalID: 3713834040997241234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_11
+      rect:
+        serializedVersion: 2
+        x: 4884
+        y: 0
+        width: 444
+        height: 109
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f6d7e3da2441410800000000000000
+      internalID: 1446854692137955107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_12
+      rect:
+        serializedVersion: 2
+        x: 5328
+        y: 0
+        width: 444
+        height: 105
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5886d4119aaba1d60800000000000000
+      internalID: 7861801334831147141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_13
+      rect:
+        serializedVersion: 2
+        x: 5772
+        y: 0
+        width: 444
+        height: 105
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7678dc853ecab2720800000000000000
+      internalID: 2822539683925165927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_14
+      rect:
+        serializedVersion: 2
+        x: 6216
+        y: 0
+        width: 444
+        height: 105
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293f48fc4321e4350800000000000000
+      internalID: 6002755371360646034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_15
+      rect:
+        serializedVersion: 2
+        x: 6660
+        y: 0
+        width: 426
+        height: 105
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778f15a9c3ed65cb0800000000000000
+      internalID: -4875465194713515913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_16
+      rect:
+        serializedVersion: 2
+        x: 7402
+        y: 0
+        width: 125
+        height: 66
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20d14c4757040720800000000000000
+      internalID: 2811380138908962860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RootWave_smooth_17
+      rect:
+        serializedVersion: 2
+        x: 7848
+        y: 0
+        width: 125
+        height: 66
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4856211744c246fe0800000000000000
+      internalID: -1196782928507279996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ee511611155cdfd4abb473530f2edd51
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":20.0,"y":1.0},"gridSpriteSize":{"x":400.0,"y":206.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      RootWave_smooth_0: 758497007571101141
+      RootWave_smooth_1: 248242528775377341
+      RootWave_smooth_10: 3713834040997241234
+      RootWave_smooth_11: 1446854692137955107
+      RootWave_smooth_12: 7861801334831147141
+      RootWave_smooth_13: 2822539683925165927
+      RootWave_smooth_14: 6002755371360646034
+      RootWave_smooth_15: -4875465194713515913
+      RootWave_smooth_16: 2811380138908962860
+      RootWave_smooth_17: -1196782928507279996
+      RootWave_smooth_2: 2814552622442471630
+      RootWave_smooth_3: -2431952706390986115
+      RootWave_smooth_4: -4047406995502084403
+      RootWave_smooth_5: 9059456181285245627
+      RootWave_smooth_6: -8438397904325744572
+      RootWave_smooth_7: -8356155756770119353
+      RootWave_smooth_8: -5112514704391595943
+      RootWave_smooth_9: 8826432784181072894
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

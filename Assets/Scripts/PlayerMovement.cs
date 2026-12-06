@@ -10,6 +10,13 @@ public class PlayerMovement : MonoBehaviour
     private float playerHalfWidth;
     private float xPosLastFrame;
 
+    // Setat pe false de abilitati (ex. Root Slam) ca sa blocheze miscarea
+    public bool CanMove { get; set; } = true;
+
+    // 1 = se uita spre dreapta, -1 = spre stanga
+    // (sprite-ul original se uita spre stanga, de aceea flipX = true inseamna dreapta)
+    public int FacingDirection => spriteRenderer.flipX ? 1 : -1;
+
     void Start()
     {
         screenBounds = Camera.main.ScreenToWorldPoint(new Vector2(Screen.width, Screen.height));
@@ -18,6 +25,13 @@ public class PlayerMovement : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (!CanMove)
+        {
+            animator.SetBool("isRunning", false);
+            xPosLastFrame = transform.position.x;
+            return;
+        }
+
         HandleMovement();
         ClampMovement();
         FlipCharacter();

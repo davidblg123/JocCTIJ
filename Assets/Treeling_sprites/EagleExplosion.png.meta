@@ -1,0 +1,482 @@
+fileFormatVersion: 2
+guid: 374babf61766cfa4ebf257d8c5362fc7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4860169451652456173
+    second: EagleExplosion_0
+  - first:
+      213: -8016598981635929081
+    second: EagleExplosion_1
+  - first:
+      213: 6021833490934741103
+    second: EagleExplosion_2
+  - first:
+      213: 1718783857764161880
+    second: EagleExplosion_3
+  - first:
+      213: 1751252759626632292
+    second: EagleExplosion_4
+  - first:
+      213: -3760237947129592138
+    second: EagleExplosion_5
+  - first:
+      213: -7498705921029508140
+    second: EagleExplosion_6
+  - first:
+      213: -8595810177957577053
+    second: EagleExplosion_7
+  - first:
+      213: 2696070091415840513
+    second: EagleExplosion_8
+  - first:
+      213: 5095734683858015029
+    second: EagleExplosion_9
+  - first:
+      213: -2826640079798726422
+    second: EagleExplosion_10
+  - first:
+      213: -7313326671149580864
+    second: EagleExplosion_11
+  - first:
+      213: 3806710679462713072
+    second: EagleExplosion_12
+  - first:
+      213: 310027986772569039
+    second: EagleExplosion_13
+  - first:
+      213: -5059961046018977832
+    second: EagleExplosion_14
+  - first:
+      213: -3152324680695733685
+    second: EagleExplosion_15
+  - first:
+      213: 5042069590148694207
+    second: EagleExplosion_16
+  - first:
+      213: -5824070546212463290
+    second: EagleExplosion_17
+  - first:
+      213: -2099718244815604019
+    second: EagleExplosion_18
+  - first:
+      213: 6670767994197405932
+    second: EagleExplosion_19
+  - first:
+      213: 1366103876477481947
+    second: EagleExplosion_20
+  - first:
+      213: 8950111087672354865
+    second: EagleExplosion_21
+  - first:
+      213: 2149093135863490232
+    second: EagleExplosion_22
+  - first:
+      213: -2156481249837423114
+    second: EagleExplosion_23
+  - first:
+      213: -7096851690606004661
+    second: EagleExplosion_24
+  - first:
+      213: -7119614385203927628
+    second: EagleExplosion_25
+  - first:
+      213: -7305129585048454122
+    second: EagleExplosion_26
+  - first:
+      213: 4997007181987055376
+    second: EagleExplosion_27
+  - first:
+      213: 9189742683628337644
+    second: EagleExplosion_28
+  - first:
+      213: -7113234175394615358
+    second: EagleExplosion_29
+  - first:
+      213: 1627122270086958775
+    second: EagleExplosion_30
+  - first:
+      213: -5883184133043418361
+    second: EagleExplosion_31
+  - first:
+      213: 2133207310299831592
+    second: EagleExplosion_32
+  - first:
+      213: 5250011143318676858
+    second: EagleExplosion_33
+  - first:
+      213: 4186961466289298430
+    second: EagleExplosion_34
+  - first:
+      213: -4608705942662315517
+    second: EagleExplosion_35
+  - first:
+      213: -1814676199675538505
+    second: EagleExplosion_36
+  - first:
+      213: -3876187729744530902
+    second: EagleExplosion_37
+  - first:
+      213: 8999869085926831548
+    second: EagleExplosion_38
+  - first:
+      213: -5756969195305239266
+    second: EagleExplosion_39
+  - first:
+      213: -4261667055198619459
+    second: EagleExplosion_40
+  - first:
+      213: 1667963986976775319
+    second: EagleExplosion_41
+  - first:
+      213: 5384567316006974963
+    second: EagleExplosion_42
+  - first:
+      213: 8988181585817886983
+    second: EagleExplosion_43
+  - first:
+      213: 5969188525074742678
+    second: EagleExplosion_44
+  - first:
+      213: 865751470588777573
+    second: EagleExplosion_45
+  - first:
+      213: -8375806617229085832
+    second: EagleExplosion_46
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EagleExplosion_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 35
+        width: 69
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311ec0e42a53d8cb0800000000000000
+      internalID: -4860169451652456173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EagleExplosion_1
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 27
+        width: 129
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c05d033b15fb090800000000000000
+      internalID: -8016598981635929081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EagleExplosion_2
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 30
+        width: 156
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6837bba7a9d19350800000000000000
+      internalID: 6021833490934741103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EagleExplosion_3
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 18
+        width: 199
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85955b7efc85ad710800000000000000
+      internalID: 1718783857764161880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EagleExplosion_4
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 1
+        width: 233
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46cc7793b13bd4810800000000000000
+      internalID: 1751252759626632292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EagleExplosion_5
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 7
+        width: 231
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b6856a7283f0dbc0800000000000000
+      internalID: -3760237947129592138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EagleExplosion_6
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 9
+        width: 222
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3fae5d1be3fe790800000000000000
+      internalID: -7498705921029508140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EagleExplosion_7
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 21
+        width: 209
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aeb62a8f2c85b880800000000000000
+      internalID: -8595810177957577053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EagleExplosion_8
+      rect:
+        serializedVersion: 2
+        x: 1873
+        y: 19
+        width: 216
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1076568b67d5a6520800000000000000
+      internalID: 2696070091415840513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1a7bf79da96ac994e80cfc1ff014e9bd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":9.0,"y":1.0},"gridSpriteSize":{"x":233.0,"y":202.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      EagleExplosion_0: -4860169451652456173
+      EagleExplosion_1: -8016598981635929081
+      EagleExplosion_2: 6021833490934741103
+      EagleExplosion_3: 1718783857764161880
+      EagleExplosion_4: 1751252759626632292
+      EagleExplosion_5: -3760237947129592138
+      EagleExplosion_6: -7498705921029508140
+      EagleExplosion_7: -8595810177957577053
+      EagleExplosion_8: 2696070091415840513
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
