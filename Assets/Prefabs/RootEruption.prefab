@@ -127,3 +127,4 @@ MonoBehaviour:
   framesPerSecond: 18
   loop: 0
   destroyWhenFinished: 1
+  fadeOutTime: 0

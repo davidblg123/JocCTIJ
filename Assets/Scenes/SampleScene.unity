@@ -382,7 +382,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b8cacdb037402bf4b960e5d0bf68936c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
-  maxHealth: 10
+  maxHealth: 1000
   flashColor: {r: 1, g: 0, b: 0, a: 1}
   flashDuration: 0.1
   knockbackStunTime: 0.25

@@ -9,7 +9,7 @@ public class EnemyHealth : MonoBehaviour
     // Lista cu toti inamicii vii din scena (folosita de vultur ca sa-si gaseasca tinta)
     public static readonly List<EnemyHealth> All = new List<EnemyHealth>();
 
-    [SerializeField] private int maxHealth = 200;
+    [SerializeField] private int maxHealth = 1000;
     [SerializeField] private Color flashColor = Color.red;
     [SerializeField] private float flashDuration = 0.1f;
     // Cat timp dupa knockback inamicul e "ametit" (util cand o sa-i faci AI de miscare)

@@ -17,6 +17,10 @@ public class EagleStrike : MonoBehaviour
     [SerializeField] private bool rotateToDirection = true;
     [SerializeField] private float spriteDrawnAngle = -25f;
 
+    // Pana ajunge la pozitia tintei, vulturul trece prin platforme si sol.
+    // Dupa ce trece de ea (a ratat), explodeaza cand atinge solul.
+    [SerializeField] private bool ignoreGroundBeforeTarget = true;
+
     [Header("Impact")]
     // Prefab cu SpriteRenderer + SimpleSpriteAnimation (explozia; loop off, destroy when finished)
     [SerializeField] private GameObject impactEffectPrefab;
@@ -27,6 +31,8 @@ public class EagleStrike : MonoBehaviour
 
     private Vector2 direction = Vector2.down;
     private int groundMask;
+    private float distanceToTarget;
+    private float distanceTravelled;
 
     // Apelat de PlayerCombat imediat dupa Instantiate
     public void Init(Vector2 targetPosition)
@@ -34,7 +40,9 @@ public class EagleStrike : MonoBehaviour
         SpriteRenderer spriteRenderer = GetComponent<SpriteRenderer>();
         PlaceholderSprite.ApplyIfEmpty(spriteRenderer, placeholderSize, placeholderColor);
 
-        direction = (targetPosition - (Vector2)transform.position).normalized;
+        Vector2 toTarget = targetPosition - (Vector2)transform.position;
+        distanceToTarget = toTarget.magnitude;
+        direction = toTarget.normalized;
         if (rotateToDirection)
         {
             // Cand zboara spre stanga, oglindim sprite-ul pe verticala ca sa nu fie cu capul in jos.
@@ -65,7 +73,9 @@ public class EagleStrike : MonoBehaviour
 
     private void Update()
     {
-        transform.position += (Vector3)(direction * (speed * Time.deltaTime));
+        float step = speed * Time.deltaTime;
+        transform.position += (Vector3)(direction * step);
+        distanceTravelled += step;
 
         // Loveste primul inamic atins
         Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, hitRadius);
@@ -79,8 +89,11 @@ public class EagleStrike : MonoBehaviour
             return;
         }
 
-        // Daca a ratat (inamicul s-a mutat) si a dat de sol/perete, explodeaza acolo
-        if (Physics2D.OverlapCircle(transform.position, hitRadius, groundMask))
+        // Daca a ratat (inamicul s-a mutat) si a dat de sol/perete, explodeaza acolo.
+        // Platformele de pe drum spre tinta sunt ignorate.
+        bool passedTarget = distanceTravelled >= distanceToTarget;
+        bool canHitGround = !ignoreGroundBeforeTarget || passedTarget;
+        if (canHitGround && Physics2D.OverlapCircle(transform.position, hitRadius, groundMask))
         {
             Explode();
         }

@@ -546,10 +546,10 @@ TextureImporter:
       name: RootWave_smooth_5
       rect:
         serializedVersion: 2
-        x: 2220
+        x: 2229
         y: 0
-        width: 444
-        height: 190
+        width: 435
+        height: 191
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -568,9 +568,9 @@ TextureImporter:
       name: RootWave_smooth_6
       rect:
         serializedVersion: 2
-        x: 2664
+        x: 2672
         y: 0
-        width: 444
+        width: 436
         height: 179
       alignment: 7
       pivot: {x: 0.5, y: 0}
@@ -590,10 +590,10 @@ TextureImporter:
       name: RootWave_smooth_7
       rect:
         serializedVersion: 2
-        x: 3108
+        x: 3121
         y: 0
-        width: 444
-        height: 163
+        width: 431
+        height: 162
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -612,9 +612,9 @@ TextureImporter:
       name: RootWave_smooth_8
       rect:
         serializedVersion: 2
-        x: 3552
+        x: 3562
         y: 0
-        width: 444
+        width: 434
         height: 128
       alignment: 7
       pivot: {x: 0.5, y: 0}
@@ -634,10 +634,10 @@ TextureImporter:
       name: RootWave_smooth_9
       rect:
         serializedVersion: 2
-        x: 3996
+        x: 4011
         y: 0
-        width: 444
-        height: 120
+        width: 429
+        height: 121
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -656,10 +656,10 @@ TextureImporter:
       name: RootWave_smooth_10
       rect:
         serializedVersion: 2
-        x: 4440
+        x: 4448
         y: 0
-        width: 444
-        height: 113
+        width: 436
+        height: 115
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -678,10 +678,10 @@ TextureImporter:
       name: RootWave_smooth_11
       rect:
         serializedVersion: 2
-        x: 4884
+        x: 4894
         y: 0
-        width: 444
-        height: 109
+        width: 430
+        height: 111
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -700,9 +700,9 @@ TextureImporter:
       name: RootWave_smooth_12
       rect:
         serializedVersion: 2
-        x: 5328
+        x: 5355
         y: 0
-        width: 444
+        width: 417
         height: 105
       alignment: 7
       pivot: {x: 0.5, y: 0}
@@ -722,10 +722,10 @@ TextureImporter:
       name: RootWave_smooth_13
       rect:
         serializedVersion: 2
-        x: 5772
+        x: 5792
         y: 0
-        width: 444
-        height: 105
+        width: 424
+        height: 108
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -744,10 +744,10 @@ TextureImporter:
       name: RootWave_smooth_14
       rect:
         serializedVersion: 2
-        x: 6216
+        x: 6237
         y: 0
-        width: 444
-        height: 105
+        width: 423
+        height: 107
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -766,10 +766,10 @@ TextureImporter:
       name: RootWave_smooth_15
       rect:
         serializedVersion: 2
-        x: 6660
+        x: 6688
         y: 0
-        width: 426
-        height: 105
+        width: 398
+        height: 104
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}

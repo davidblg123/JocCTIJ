@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2, y: 2, z: 1.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -91,7 +91,7 @@ SpriteRenderer:
   m_Size: {x: 1, y: 1}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
 --- !u!114 &4200000000000000004
@@ -107,11 +107,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EagleStrike
   damage: 5
-  speed: 14
+  speed: 25
   hitRadius: 0.5
   lifetime: 4
   rotateToDirection: 1
   spriteDrawnAngle: -25
+  ignoreGroundBeforeTarget: 1
   impactEffectPrefab: {fileID: 1150221959107010833, guid: 3e67c803faab4d84780be023ea606e58, type: 3}
   placeholderSize: {x: 0.8, y: 0.8}
   placeholderColor: {r: 0.9, g: 0.75, b: 0.2, a: 1}
@@ -135,3 +136,4 @@ MonoBehaviour:
   framesPerSecond: 10
   loop: 1
   destroyWhenFinished: 0
+  fadeOutTime: 0
